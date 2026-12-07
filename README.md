@@ -72,14 +72,106 @@ Atomic Semi is a semiconductor company founded in 2023 by Sam Zeloof and Jim Kel
 
 Everything profiled for Atomic Semi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/atomic-semi/](https://apis.io/providers/atomic-semi/)** — or go straight to one of the APIs or properties below.
 
+### APIs (64)
+
+- [Atomic Semi API Key API](https://apis.io/apis/atomic-semi/atomic-semi-api-key-api/) — Operations for managing api keys
+- [Atomic Semi Application API](https://apis.io/apis/atomic-semi/atomic-semi-application-api/) — Operations for managing applications
+- [Atomic Semi Application Feedback API](https://apis.io/apis/atomic-semi/atomic-semi-application-feedback-api/) — Operations for managing application feedbacks
+- [Atomic Semi Application Feedback Request API](https://apis.io/apis/atomic-semi/atomic-semi-application-feedback-request-api/) — Operations for managing application feedback requests
+- [Atomic Semi Application Form API](https://apis.io/apis/atomic-semi/atomic-semi-application-form-api/) — Operations for managing application forms
+- [Atomic Semi Application Hiring Team Role API](https://apis.io/apis/atomic-semi/atomic-semi-application-hiring-team-role-api/) — Operations for managing application hiring team roles
+- [Atomic Semi Approval API](https://apis.io/apis/atomic-semi/atomic-semi-approval-api/) — Operations for managing approvals
+- [Atomic Semi Approval Definition API](https://apis.io/apis/atomic-semi/atomic-semi-approval-definition-api/) — Operations for managing approval definitions
+- [Atomic Semi Archive Reason API](https://apis.io/apis/atomic-semi/atomic-semi-archive-reason-api/) — Operations for managing archive reasons
+- [Atomic Semi Assessment API](https://apis.io/apis/atomic-semi/atomic-semi-assessment-api/) — Operations for managing assessments
+- [Atomic Semi Audit Log API](https://apis.io/apis/atomic-semi/atomic-semi-audit-log-api/) — Operations for managing audit logs
+- [Atomic Semi Brand API](https://apis.io/apis/atomic-semi/atomic-semi-brand-api/) — Operations for managing brands
+- [Atomic Semi Calendar API](https://apis.io/apis/atomic-semi/atomic-semi-calendar-api/) — Operations for managing calendars
+- [Atomic Semi Candidate API](https://apis.io/apis/atomic-semi/atomic-semi-candidate-api/) — Operations for managing candidates
+- [Atomic Semi Candidate Tag API](https://apis.io/apis/atomic-semi/atomic-semi-candidate-tag-api/) — Operations for managing candidate tags
+- [Atomic Semi Close Reason API](https://apis.io/apis/atomic-semi/atomic-semi-close-reason-api/) — Operations for managing close reasons
+- [Atomic Semi Communication Template API](https://apis.io/apis/atomic-semi/atomic-semi-communication-template-api/) — Operations for managing communication templates
+- [Atomic Semi Custom Field API](https://apis.io/apis/atomic-semi/atomic-semi-custom-field-api/) — Operations for managing custom fields
+- [Atomic Semi Department & Team API](https://apis.io/apis/atomic-semi/atomic-semi-department-team-api/) — Operations for managing department & teams
+- [Atomic Semi E-signature Document Template API](https://apis.io/apis/atomic-semi/atomic-semi-e-signature-document-template-api/) — Operations for managing e-signature document templates
+- [Atomic Semi E-signature Provider API](https://apis.io/apis/atomic-semi/atomic-semi-e-signature-provider-api/) — Operations for managing e-signature providers
+- [Atomic Semi E-signature Request Template API](https://apis.io/apis/atomic-semi/atomic-semi-e-signature-request-template-api/) — Operations for managing e-signature request templates
+- [Atomic Semi Email Sender API](https://apis.io/apis/atomic-semi/atomic-semi-email-sender-api/) — Operations for managing email senders
+- [Atomic Semi Email Sync Blocked Address API](https://apis.io/apis/atomic-semi/atomic-semi-email-sync-blocked-address-api/) — Operations for managing email sync blocked addresss
+- [Atomic Semi Feedback Form Definition API](https://apis.io/apis/atomic-semi/atomic-semi-feedback-form-definition-api/) — Operations for managing feedback form definitions
+- [Atomic Semi File API](https://apis.io/apis/atomic-semi/atomic-semi-file-api/) — Operations for managing files
+- [Atomic Semi Hiring Team API](https://apis.io/apis/atomic-semi/atomic-semi-hiring-team-api/) — Operations for managing hiring teams
+- [Atomic Semi Hiring Team Role API](https://apis.io/apis/atomic-semi/atomic-semi-hiring-team-role-api/) — Operations for managing hiring team roles
+- [Atomic Semi Interview API](https://apis.io/apis/atomic-semi/atomic-semi-interview-api/) — Operations for managing interviews
+- [Atomic Semi Interview Briefing API](https://apis.io/apis/atomic-semi/atomic-semi-interview-briefing-api/) — Operations for managing interview briefings
+- [Atomic Semi Interview Event API](https://apis.io/apis/atomic-semi/atomic-semi-interview-event-api/) — Operations for managing interview events
+- [Atomic Semi Interview Plan API](https://apis.io/apis/atomic-semi/atomic-semi-interview-plan-api/) — Operations for managing interview plans
+- [Atomic Semi Interview Schedule API](https://apis.io/apis/atomic-semi/atomic-semi-interview-schedule-api/) — Operations for managing interview schedules
+- [Atomic Semi Interview Stage API](https://apis.io/apis/atomic-semi/atomic-semi-interview-stage-api/) — Operations for managing interview stages
+- [Atomic Semi Interview Stage Group API](https://apis.io/apis/atomic-semi/atomic-semi-interview-stage-group-api/) — Operations for managing interview stage groups
+- [Atomic Semi Interviewer Pool API](https://apis.io/apis/atomic-semi/atomic-semi-interviewer-pool-api/) — Operations for managing interviewer pools
+- [Atomic Semi Job API](https://apis.io/apis/atomic-semi/atomic-semi-job-api/) — Operations for managing jobs
+- [Atomic Semi Job Board API](https://apis.io/apis/atomic-semi/atomic-semi-job-board-api/) — Operations for managing job boards
+- [Atomic Semi Job Interview Plan Activity API](https://apis.io/apis/atomic-semi/atomic-semi-job-interview-plan-activity-api/) — Operations for managing job interview plan activitys
+- [Atomic Semi Job Interview Plan API](https://apis.io/apis/atomic-semi/atomic-semi-job-interview-plan-api/) — Operations for managing job interview plans
+- [Atomic Semi Job Posting API](https://apis.io/apis/atomic-semi/atomic-semi-job-posting-api/) — Operations for managing job postings
+- [Atomic Semi Job Template API](https://apis.io/apis/atomic-semi/atomic-semi-job-template-api/) — Operations for managing job templates
+- [Atomic Semi Location API](https://apis.io/apis/atomic-semi/atomic-semi-location-api/) — Operations for managing locations
+- [Atomic Semi Notetaker Transcript API](https://apis.io/apis/atomic-semi/atomic-semi-notetaker-transcript-api/) — Operations for managing notetaker transcripts
+- [Atomic Semi Offer API](https://apis.io/apis/atomic-semi/atomic-semi-offer-api/) — Operations for managing offers
+- [Atomic Semi Offer Process API](https://apis.io/apis/atomic-semi/atomic-semi-offer-process-api/) — Operations for managing offer processs
+- [Atomic Semi Openings API](https://apis.io/apis/atomic-semi/atomic-semi-openings-api/) — Operations for managing openingss
+- [Atomic Semi Project API](https://apis.io/apis/atomic-semi/atomic-semi-project-api/) — Operations for managing projects
+- [Atomic Semi Referral API](https://apis.io/apis/atomic-semi/atomic-semi-referral-api/) — Operations for managing referrals
+- [Atomic Semi Referral Form API](https://apis.io/apis/atomic-semi/atomic-semi-referral-form-api/) — Operations for managing referral forms
+- [Atomic Semi Report API](https://apis.io/apis/atomic-semi/atomic-semi-report-api/) — Operations for managing reports
+- [Atomic Semi Sequence API](https://apis.io/apis/atomic-semi/atomic-semi-sequence-api/) — Operations for managing sequences
+- [Atomic Semi Sequence Template API](https://apis.io/apis/atomic-semi/atomic-semi-sequence-template-api/) — Operations for managing sequence templates
+- [Atomic Semi Source API](https://apis.io/apis/atomic-semi/atomic-semi-source-api/) — Operations for managing sources
+- [Atomic Semi Source Tracking Links API](https://apis.io/apis/atomic-semi/atomic-semi-source-tracking-links-api/) — Operations for managing source tracking linkss
+- [Atomic Semi Survey Form Definition API](https://apis.io/apis/atomic-semi/atomic-semi-survey-form-definition-api/) — Operations for managing survey form definitions
+- [Atomic Semi Survey Request API](https://apis.io/apis/atomic-semi/atomic-semi-survey-request-api/) — Operations for managing survey requests
+- [Atomic Semi Survey Submission API](https://apis.io/apis/atomic-semi/atomic-semi-survey-submission-api/) — Operations for managing survey submissions
+- [Atomic Semi Take Home Assignment API](https://apis.io/apis/atomic-semi/atomic-semi-take-home-assignment-api/) — Operations for managing take home assignments
+- [Atomic Semi Template Token API](https://apis.io/apis/atomic-semi/atomic-semi-template-token-api/) — Operations for managing template tokens
+- [Atomic Semi User API](https://apis.io/apis/atomic-semi/atomic-semi-user-api/) — Operations for managing users
+- [Atomic Semi Version API](https://apis.io/apis/atomic-semi/atomic-semi-version-api/) — Operations for managing versions
+- [Atomic Semi Webhook API](https://apis.io/apis/atomic-semi/atomic-semi-webhook-api/) — Operations for managing webhooks
+- [Atomic Semi Webhook Payloads API](https://apis.io/apis/atomic-semi/atomic-semi-webhook-payloads-api/) — The Webhook Payloads API from Atomic Semi, for webhook payloads.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Atomic Semi Webhooks](https://apis.io/asyncapis/atomic-semi/atomic-semi-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Atomic Semi Agentic Access](https://apis.io/agentic-access/atomic-semi/atomic-semi-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Atomic Semi Context](https://apis.io/jsonld/atomic-semi/atomic-semi-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Atomic Semi API Rules](https://apis.io/rules/atomic-semi/atomic-semi-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Atomic Semi Authentication](https://apis.io/security/atomic-semi/atomic-semi-authentication/)
 - [Atomic Semi Domain Security](https://apis.io/security/atomic-semi/atomic-semi-domain-security/)
 
 ## Where to find this API
@@ -87,10 +179,12 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://fab2.com/)
+- [Documentation](https://developers.ashbyhq.com/)
+- [Getting started](https://docs.ashbyhq.com/initial-setup-and-migrations)
 
 ## API Evangelist rating
 
-**Kin Score 3.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.1** — minimal · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -124,6 +218,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
