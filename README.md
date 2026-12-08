@@ -155,6 +155,37 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Atomic Semi Agentic Access](https://apis.io/agentic-access/atomic-semi/atomic-semi-agentic-access/)
 
+#### JSON Schema (119)
+
+The data models the API reads and writes.
+
+- [ApiKeyInfoRequest](https://apis.io/schemas/atomic-semi/atomic-semi-api-key-info-request/)
+- [ApiKeyInfoSuccessResponse](https://apis.io/schemas/atomic-semi/atomic-semi-api-key-info-success-response/)
+- [ApplicationChangeStageRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-change-stage-request/)
+- [ApplicationCreateRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-create-request/)
+- [ApplicationFeedbackListRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-feedback-list-request/)
+- [ApplicationFeedbackListSuccessResponse](https://apis.io/schemas/atomic-semi/atomic-semi-application-feedback-list-success-response/)
+- [ApplicationFeedbackRequestCreateRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-feedback-request-create-request/)
+- [ApplicationFeedbackRequestCreateSuccessResponse](https://apis.io/schemas/atomic-semi/atomic-semi-application-feedback-request-create-success-response/)
+- [ApplicationFeedbackRequestListRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-feedback-request-list-request/)
+- [ApplicationFeedbackRequestListSuccessResponse](https://apis.io/schemas/atomic-semi/atomic-semi-application-feedback-request-list-success-response/)
+- [ApplicationFeedbackSubmitRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-feedback-submit-request/)
+- [ApplicationFeedbackSubmitSuccessResponse](https://apis.io/schemas/atomic-semi/atomic-semi-application-feedback-submit-success-response/)
+- [ApplicationFormSubmitRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-form-submit-request/)
+- [ApplicationFormSubmitSuccessResponse](https://apis.io/schemas/atomic-semi/atomic-semi-application-form-submit-success-response/)
+- [ApplicationHiringTeamRoleListRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-hiring-team-role-list-request/)
+- [ApplicationHiringTeamRoleListSuccessResponse](https://apis.io/schemas/atomic-semi/atomic-semi-application-hiring-team-role-list-success-response/)
+- [ApplicationListRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-list-request/)
+- [ApplicationTransferRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-transfer-request/)
+- [ApplicationUpdateHistoryRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-update-history-request/)
+- [ApplicationUpdateRequest](https://apis.io/schemas/atomic-semi/atomic-semi-application-update-request/)
+- [ApprovalDefinitionUpdateRequest](https://apis.io/schemas/atomic-semi/atomic-semi-approval-definition-update-request/)
+- [ApprovalDefinitionUpdateResponse](https://apis.io/schemas/atomic-semi/atomic-semi-approval-definition-update-response/)
+- [ApprovalListRequest](https://apis.io/schemas/atomic-semi/atomic-semi-approval-list-request/)
+- [ApprovalListSuccessResponse](https://apis.io/schemas/atomic-semi/atomic-semi-approval-list-success-response/)
+- [ArchiveReasonListRequest](https://apis.io/schemas/atomic-semi/atomic-semi-archive-reason-list-request/)
+- …and 94 more published on APIs.io
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
@@ -179,12 +210,12 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://fab2.com/)
-- [Documentation](https://developers.ashbyhq.com/)
 - [Getting started](https://docs.ashbyhq.com/initial-setup-and-migrations)
+- [Pricing](https://www.ashbyhq.com/pricing)
 
 ## API Evangelist rating
 
-**Kin Score 3.1** — minimal · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 2.2** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -195,7 +226,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 1.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -211,7 +242,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -220,8 +251,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/atomic-semi/](https://apis.io/providers/atomic-semi/).
 
